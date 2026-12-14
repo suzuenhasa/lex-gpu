@@ -1,0 +1,881 @@
+{
+  "asjp_bg_null": {
+    "mean_z": 0.2915,
+    "sd_z": 1.2244,
+    "n_bg_pairs": 1490108
+  },
+  "macro_family_stress_test": [
+    {
+      "hypothesis": "Austronesian \u2194 Kra-Dai (Austro-Tai!)",
+      "note": "Controversial (Sagart/Ostapirat)",
+      "n_pairs": 1803,
+      "mean_z": 0.94,
+      "median_z": 0.89,
+      "p95_z": 2.97,
+      "frac_z_ge_2": 0.188,
+      "top_pair": {
+        "lang1": "BWAIDOKA",
+        "lang2": "ZHUANG_GUANGXI_JINGXI_XILAI",
+        "z": 5.49
+      }
+    },
+    {
+      "hypothesis": "Turkic \u2194 Mongolic (Altaic Core)",
+      "note": "Controversial (Altaic vs Sprachbund)",
+      "n_pairs": 70,
+      "mean_z": 1.326,
+      "median_z": 1.352,
+      "p95_z": 2.98,
+      "frac_z_ge_2": 0.3286,
+      "top_pair": {
+        "lang1": "TATAR_2",
+        "lang2": "TACHENG_DAGUR",
+        "z": 3.21
+      }
+    },
+    {
+      "hypothesis": "Mongolic \u2194 Tungusic (Altaic East)",
+      "note": "Controversial (Altaic/Transeurasian)",
+      "n_pairs": 27,
+      "mean_z": 2.685,
+      "median_z": 2.934,
+      "p95_z": 4.31,
+      "frac_z_ge_2": 0.7407,
+      "top_pair": {
+        "lang1": "BURIAT_RUSSIA_2",
+        "lang2": "EVENKI",
+        "z": 4.88
+      }
+    },
+    {
+      "hypothesis": "Uralic \u2194 Yukaghir (Uralo-Yukaghir!)",
+      "note": "Controversial (Collinder/Nikolaeva)",
+      "n_pairs": 58,
+      "mean_z": 1.181,
+      "median_z": 0.799,
+      "p95_z": 3.46,
+      "frac_z_ge_2": 0.2759,
+      "top_pair": {
+        "lang1": "NORTHERN_SELKUP",
+        "lang2": "SOUTHERN_YUKAGHIR",
+        "z": 3.66
+      }
+    },
+    {
+      "hypothesis": "Uralic \u2194 Indo-European (Indo-Uralic!)",
+      "note": "Controversial (Kortlandt/Kloekhorst)",
+      "n_pairs": 2676,
+      "mean_z": 0.877,
+      "median_z": 0.81,
+      "p95_z": 3.02,
+      "frac_z_ge_2": 0.1831,
+      "top_pair": {
+        "lang1": "ESTONIAN",
+        "lang2": "BULGARIAN_2",
+        "z": 6.59
+      }
+    },
+    {
+      "hypothesis": "Uralic \u2194 Eskimo-Aleut (Uralo-Siberian!)",
+      "note": "Controversial (Fortescue)",
+      "n_pairs": 116,
+      "mean_z": 0.175,
+      "median_z": 0.197,
+      "p95_z": 2.24,
+      "frac_z_ge_2": 0.069,
+      "top_pair": {
+        "lang1": "NORTHERN_SELKUP",
+        "lang2": "CENTRAL_SIBERIAN_YUPIK",
+        "z": 3.02
+      }
+    },
+    {
+      "hypothesis": "Uralic \u2194 Dravidian (Elamo-Uralic/Drav.)",
+      "note": "Speculative Deep Hypothesis",
+      "n_pairs": 580,
+      "mean_z": 0.803,
+      "median_z": 0.771,
+      "p95_z": 2.64,
+      "frac_z_ge_2": 0.1397,
+      "top_pair": {
+        "lang1": "UDMURT_2",
+        "lang2": "TELUGU",
+        "z": 4.78
+      }
+    },
+    {
+      "hypothesis": "Japonic \u2194 Koreanic (Transeurasian)",
+      "note": "Debated (Whitman/Robbeets)",
+      "n_pairs": 6,
+      "mean_z": -0.886,
+      "median_z": -0.85,
+      "p95_z": 0.07,
+      "frac_z_ge_2": 0.0,
+      "top_pair": {
+        "lang1": "OKI_NO_ERABU",
+        "lang2": "JEJUEO",
+        "z": 0.12
+      }
+    },
+    {
+      "hypothesis": "Yeniseian \u2194 Na-Dene (Dene-Yeniseian!)",
+      "note": "Famous (Vajda 2008: Siberia\u2194N.America!)",
+      "n_pairs": 8,
+      "mean_z": 0.313,
+      "median_z": 0.653,
+      "p95_z": 1.31,
+      "frac_z_ge_2": 0.0,
+      "top_pair": {
+        "lang1": "KET_2",
+        "lang2": "TAGISH",
+        "z": 1.34
+      }
+    },
+    {
+      "hypothesis": "Basque \u2194 Kartvelian/Cauc (Vasconic)",
+      "note": "Speculative (Vennemann/Bengtson)",
+      "n_pairs": 1,
+      "mean_z": -0.755,
+      "median_z": -0.755,
+      "p95_z": -0.75,
+      "frac_z_ge_2": 0.0,
+      "top_pair": {
+        "lang1": "BASQUE",
+        "lang2": "GEORGIAN_2",
+        "z": -0.75
+      }
+    },
+    {
+      "hypothesis": "Indo-European \u2194 Afro-Asiatic (Nostratic)",
+      "note": "Speculative (Nostratic)",
+      "n_pairs": 4230,
+      "mean_z": 0.518,
+      "median_z": 0.482,
+      "p95_z": 2.62,
+      "frac_z_ge_2": 0.1123,
+      "top_pair": {
+        "lang1": "CROATIAN_2",
+        "lang2": "BUWAL",
+        "z": 7.33
+      }
+    },
+    {
+      "hypothesis": "Sino-Tibetan \u2194 Austroasiatic (East Asia)",
+      "note": "Areal Contact / Loanword Control",
+      "n_pairs": 2438,
+      "mean_z": 0.641,
+      "median_z": 0.584,
+      "p95_z": 2.81,
+      "frac_z_ge_2": 0.1304,
+      "top_pair": {
+        "lang1": "BWE_KAREN",
+        "lang2": "NYAKUR",
+        "z": 5.67
+      }
+    },
+    {
+      "hypothesis": "NEG CTRL: Mayan \u2194 Atlantic-Congo",
+      "note": "Negative Control (Zero Contact)",
+      "n_pairs": 15600,
+      "mean_z": 0.285,
+      "median_z": 0.236,
+      "p95_z": 2.19,
+      "frac_z_ge_2": 0.0701,
+      "top_pair": {
+        "lang1": "EASTERN_KEKCHI_CAHABON",
+        "lang2": "NUGUNU_2",
+        "z": 7.28
+      }
+    },
+    {
+      "hypothesis": "NEG CTRL: Pama-Nyungan \u2194 Uralic",
+      "note": "Negative Control (Zero Contact)",
+      "n_pairs": 1129,
+      "mean_z": 0.002,
+      "median_z": -0.039,
+      "p95_z": 1.87,
+      "frac_z_ge_2": 0.0372,
+      "top_pair": {
+        "lang1": "GURINDJI_2",
+        "lang2": "KOMI_PERMYAK_2",
+        "z": 3.74
+      }
+    }
+  ],
+  "long_distance_non_colonial_anomalies": [
+    {
+      "lang1": "ABKHAZ_2",
+      "fam1": "Abkhaz-Adyge",
+      "macro1": "Eurasia",
+      "lang2": "AZOYU_TLAPANEC",
+      "fam2": "Otomanguean",
+      "macro2": "North America",
+      "dist_km": 12179.0,
+      "z_score": 115.45,
+      "n_shared": 40
+    },
+    {
+      "lang1": "BALESE",
+      "fam1": "Central Sudanic",
+      "macro1": "Africa",
+      "lang2": "BUGURDZI_ROMANI",
+      "fam2": "Indo-European",
+      "macro2": "Eurasia",
+      "dist_km": 4589.0,
+      "z_score": 11.8,
+      "n_shared": 40
+    },
+    {
+      "lang1": "ILA_2",
+      "fam1": "Atlantic-Congo",
+      "macro1": "Africa",
+      "lang2": "RUFIJI",
+      "fam2": "Bookkeeping",
+      "macro2": "Africa",
+      "dist_km": 1572.0,
+      "z_score": 10.72,
+      "n_shared": 69
+    },
+    {
+      "lang1": "JOWULU",
+      "fam1": "Mande",
+      "macro1": "Africa",
+      "lang2": "ADI_GALO",
+      "fam2": "Sino-Tibetan",
+      "macro2": "Eurasia",
+      "dist_km": 10358.0,
+      "z_score": 9.97,
+      "n_shared": 39
+    },
+    {
+      "lang1": "KROBU",
+      "fam1": "Atlantic-Congo",
+      "macro1": "Africa",
+      "lang2": "SALT_YUI",
+      "fam2": "Nuclear Trans New Guinea",
+      "macro2": "Papunesia",
+      "dist_km": 16643.0,
+      "z_score": 8.99,
+      "n_shared": 46
+    },
+    {
+      "lang1": "SAYULA_POPOLUCA",
+      "fam1": "Mixe-Zoque",
+      "macro1": "North America",
+      "lang2": "AKAN_ASANTE",
+      "fam2": "Atlantic-Congo",
+      "macro2": "Africa",
+      "dist_km": 10190.0,
+      "z_score": 8.4,
+      "n_shared": 52
+    },
+    {
+      "lang1": "WOUNAAN",
+      "fam1": "Chocoan",
+      "macro1": "South America",
+      "lang2": "BUGURDZI_ROMANI",
+      "fam2": "Indo-European",
+      "macro2": "Eurasia",
+      "dist_km": 10371.0,
+      "z_score": 8.25,
+      "n_shared": 39
+    },
+    {
+      "lang1": "YELOGU",
+      "fam1": "Ndu",
+      "macro1": "Papunesia",
+      "lang2": "DAMELI_2",
+      "fam2": "Indo-European",
+      "macro2": "Eurasia",
+      "dist_km": 8580.0,
+      "z_score": 8.22,
+      "n_shared": 38
+    },
+    {
+      "lang1": "AUKAN",
+      "fam1": "Indo-European",
+      "macro1": "South America",
+      "lang2": "BIGA",
+      "fam2": "Austronesian",
+      "macro2": "Papunesia",
+      "dist_km": 19389.0,
+      "z_score": 8.16,
+      "n_shared": 40
+    },
+    {
+      "lang1": "CHONTAL_TABASCO",
+      "fam1": "Mayan",
+      "macro1": "North America",
+      "lang2": "CHOROTE",
+      "fam2": "Mataguayan",
+      "macro2": "South America",
+      "dist_km": 5581.0,
+      "z_score": 8.05,
+      "n_shared": 39
+    },
+    {
+      "lang1": "BOGAYA",
+      "fam1": "Bogaya",
+      "macro1": "Papunesia",
+      "lang2": "EASTERN_OROMO_2",
+      "fam2": "Afro-Asiatic",
+      "macro2": "Africa",
+      "dist_km": 11229.0,
+      "z_score": 8.03,
+      "n_shared": 38
+    },
+    {
+      "lang1": "MEADOW_MARI_2",
+      "fam1": "Uralic",
+      "macro1": "Eurasia",
+      "lang2": "BUWAL",
+      "fam2": "Afro-Asiatic",
+      "macro2": "Africa",
+      "dist_km": 5919.0,
+      "z_score": 8.02,
+      "n_shared": 40
+    },
+    {
+      "lang1": "SIPAKAPENSE",
+      "fam1": "Mayan",
+      "macro1": "North America",
+      "lang2": "BEN_TEY_DOGON",
+      "fam2": "Dogon",
+      "macro2": "Africa",
+      "dist_km": 9435.0,
+      "z_score": 8.0,
+      "n_shared": 39
+    },
+    {
+      "lang1": "TELUGU",
+      "fam1": "Dravidian",
+      "macro1": "Eurasia",
+      "lang2": "EWE",
+      "fam2": "Atlantic-Congo",
+      "macro2": "Africa",
+      "dist_km": 8597.0,
+      "z_score": 7.78,
+      "n_shared": 40
+    },
+    {
+      "lang1": "BARIKEWA",
+      "fam1": "Turama-Kikori",
+      "macro1": "Papunesia",
+      "lang2": "BERIA",
+      "fam2": "Saharan",
+      "macro2": "Africa",
+      "dist_km": 13432.0,
+      "z_score": 7.64,
+      "n_shared": 40
+    },
+    {
+      "lang1": "LIANGMAI",
+      "fam1": "Sino-Tibetan",
+      "macro1": "Eurasia",
+      "lang2": "BULI_NIGERIA",
+      "fam2": "Afro-Asiatic",
+      "macro2": "Africa",
+      "dist_km": 9013.0,
+      "z_score": 7.45,
+      "n_shared": 39
+    },
+    {
+      "lang1": "CROATIAN_2",
+      "fam1": "Indo-European",
+      "macro1": "Eurasia",
+      "lang2": "BUWAL",
+      "fam2": "Afro-Asiatic",
+      "macro2": "Africa",
+      "dist_km": 3933.0,
+      "z_score": 7.33,
+      "n_shared": 40
+    },
+    {
+      "lang1": "AVAR_2",
+      "fam1": "Nakh-Daghestanian",
+      "macro1": "Eurasia",
+      "lang2": "KRUMEN_PYE",
+      "fam2": "Kru",
+      "macro2": "Africa",
+      "dist_km": 6692.0,
+      "z_score": 7.32,
+      "n_shared": 55
+    },
+    {
+      "lang1": "EASTERN_KEKCHI_CAHABON",
+      "fam1": "Mayan",
+      "macro1": "North America",
+      "lang2": "NUGUNU_2",
+      "fam2": "Atlantic-Congo",
+      "macro2": "Africa",
+      "dist_km": 11050.0,
+      "z_score": 7.28,
+      "n_shared": 42
+    },
+    {
+      "lang1": "BAKOSSI",
+      "fam1": "Atlantic-Congo",
+      "macro1": "Africa",
+      "lang2": "CHILISSO",
+      "fam2": "Indo-European",
+      "macro2": "Eurasia",
+      "dist_km": 7325.0,
+      "z_score": 7.13,
+      "n_shared": 40
+    }
+  ],
+  "northeuralex_deep_core_cross_family": [
+    {
+      "lang1": "Bengali",
+      "fam1": "Indo-European",
+      "lang2": "Malayalam",
+      "fam2": "Dravidian",
+      "z_core_swadesh": 7.57,
+      "z_cultural": 22.52,
+      "core_to_cult_ratio": 0.34
+    },
+    {
+      "lang1": "Komi-Permyak",
+      "fam1": "Uralic",
+      "lang2": "Croatian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 7.01,
+      "z_cultural": 21.72,
+      "core_to_cult_ratio": 0.32
+    },
+    {
+      "lang1": "Komi-Permyak",
+      "fam1": "Uralic",
+      "lang2": "Slovene",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 6.74,
+      "z_cultural": 21.12,
+      "core_to_cult_ratio": 0.32
+    },
+    {
+      "lang1": "Komi-Permyak",
+      "fam1": "Uralic",
+      "lang2": "Ukrainian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 6.54,
+      "z_cultural": 22.66,
+      "core_to_cult_ratio": 0.29
+    },
+    {
+      "lang1": "Hill Mari",
+      "fam1": "Uralic",
+      "lang2": "Polish",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 6.24,
+      "z_cultural": 11.51,
+      "core_to_cult_ratio": 0.54
+    },
+    {
+      "lang1": "Meadow Mari",
+      "fam1": "Uralic",
+      "lang2": "Polish",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 6.22,
+      "z_cultural": 10.89,
+      "core_to_cult_ratio": 0.57
+    },
+    {
+      "lang1": "Bengali",
+      "fam1": "Indo-European",
+      "lang2": "Kannada",
+      "fam2": "Dravidian",
+      "z_core_swadesh": 6.2,
+      "z_cultural": 14.99,
+      "core_to_cult_ratio": 0.41
+    },
+    {
+      "lang1": "Northern Kurdish",
+      "fam1": "Indo-European",
+      "lang2": "Lezgian",
+      "fam2": "Nakh-Daghestanian",
+      "z_core_swadesh": 5.87,
+      "z_cultural": 17.4,
+      "core_to_cult_ratio": 0.34
+    },
+    {
+      "lang1": "Komi-Zyrian",
+      "fam1": "Uralic",
+      "lang2": "Croatian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.86,
+      "z_cultural": 16.21,
+      "core_to_cult_ratio": 0.36
+    },
+    {
+      "lang1": "Northern Khanty",
+      "fam1": "Uralic",
+      "lang2": "Croatian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.82,
+      "z_cultural": 16.81,
+      "core_to_cult_ratio": 0.35
+    },
+    {
+      "lang1": "Hill Mari",
+      "fam1": "Uralic",
+      "lang2": "Slovak",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.76,
+      "z_cultural": 13.15,
+      "core_to_cult_ratio": 0.44
+    },
+    {
+      "lang1": "Western Farsi",
+      "fam1": "Indo-European",
+      "lang2": "Northern Uzbek",
+      "fam2": "Turkic",
+      "z_core_swadesh": 5.73,
+      "z_cultural": 26.61,
+      "core_to_cult_ratio": 0.22
+    },
+    {
+      "lang1": "Northern Khanty",
+      "fam1": "Uralic",
+      "lang2": "Ukrainian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.64,
+      "z_cultural": 15.81,
+      "core_to_cult_ratio": 0.36
+    },
+    {
+      "lang1": "Komi-Zyrian",
+      "fam1": "Uralic",
+      "lang2": "Slovene",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.53,
+      "z_cultural": 14.41,
+      "core_to_cult_ratio": 0.38
+    },
+    {
+      "lang1": "Kildin Sami",
+      "fam1": "Uralic",
+      "lang2": "Western Farsi",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.44,
+      "z_cultural": 3.57,
+      "core_to_cult_ratio": 1.53
+    },
+    {
+      "lang1": "Buryat",
+      "fam1": "Mongolic-Khitan",
+      "lang2": "Malayalam",
+      "fam2": "Dravidian",
+      "z_core_swadesh": 5.44,
+      "z_cultural": 10.32,
+      "core_to_cult_ratio": 0.53
+    },
+    {
+      "lang1": "Northern Khanty",
+      "fam1": "Uralic",
+      "lang2": "Slovene",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.41,
+      "z_cultural": 16.24,
+      "core_to_cult_ratio": 0.33
+    },
+    {
+      "lang1": "Northern Uzbek",
+      "fam1": "Turkic",
+      "lang2": "Khalkha Mongolian",
+      "fam2": "Mongolic-Khitan",
+      "z_core_swadesh": 5.37,
+      "z_cultural": 11.94,
+      "core_to_cult_ratio": 0.45
+    },
+    {
+      "lang1": "Hill Mari",
+      "fam1": "Uralic",
+      "lang2": "Belarusian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.35,
+      "z_cultural": 11.93,
+      "core_to_cult_ratio": 0.45
+    },
+    {
+      "lang1": "Komi-Zyrian",
+      "fam1": "Uralic",
+      "lang2": "Hindi",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.29,
+      "z_cultural": 11.87,
+      "core_to_cult_ratio": 0.45
+    },
+    {
+      "lang1": "Komi-Zyrian",
+      "fam1": "Uralic",
+      "lang2": "Ukrainian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.27,
+      "z_cultural": 16.68,
+      "core_to_cult_ratio": 0.32
+    },
+    {
+      "lang1": "Veps",
+      "fam1": "Uralic",
+      "lang2": "Western Farsi",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.26,
+      "z_cultural": 10.18,
+      "core_to_cult_ratio": 0.52
+    },
+    {
+      "lang1": "Hungarian",
+      "fam1": "Uralic",
+      "lang2": "Tatar",
+      "fam2": "Turkic",
+      "z_core_swadesh": 5.25,
+      "z_cultural": 5.91,
+      "core_to_cult_ratio": 0.89
+    },
+    {
+      "lang1": "Estonian",
+      "fam1": "Uralic",
+      "lang2": "Avar",
+      "fam2": "Nakh-Daghestanian",
+      "z_core_swadesh": 5.22,
+      "z_cultural": 9.8,
+      "core_to_cult_ratio": 0.53
+    },
+    {
+      "lang1": "Kildin Sami",
+      "fam1": "Uralic",
+      "lang2": "Armenian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.18,
+      "z_cultural": 6.0,
+      "core_to_cult_ratio": 0.86
+    },
+    {
+      "lang1": "Hill Mari",
+      "fam1": "Uralic",
+      "lang2": "Bulgarian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.12,
+      "z_cultural": 12.16,
+      "core_to_cult_ratio": 0.42
+    },
+    {
+      "lang1": "Catalan",
+      "fam1": "Indo-European",
+      "lang2": "Standard Arabic",
+      "fam2": "Afro-Asiatic",
+      "z_core_swadesh": 5.12,
+      "z_cultural": 7.86,
+      "core_to_cult_ratio": 0.65
+    },
+    {
+      "lang1": "Ossetian",
+      "fam1": "Indo-European",
+      "lang2": "Lezgian",
+      "fam2": "Nakh-Daghestanian",
+      "z_core_swadesh": 5.11,
+      "z_cultural": 18.02,
+      "core_to_cult_ratio": 0.28
+    },
+    {
+      "lang1": "Veps",
+      "fam1": "Uralic",
+      "lang2": "Bengali",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.09,
+      "z_cultural": 6.57,
+      "core_to_cult_ratio": 0.78
+    },
+    {
+      "lang1": "Hungarian",
+      "fam1": "Uralic",
+      "lang2": "North Azerbaijani",
+      "fam2": "Turkic",
+      "z_core_swadesh": 5.09,
+      "z_cultural": 7.03,
+      "core_to_cult_ratio": 0.72
+    }
+  ],
+  "northeuralex_highest_core_ratio": [
+    {
+      "lang1": "Kildin Sami",
+      "fam1": "Uralic",
+      "lang2": "Western Farsi",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.44,
+      "z_cultural": 3.57,
+      "core_to_cult_ratio": 1.53
+    },
+    {
+      "lang1": "Nganasan",
+      "fam1": "Uralic",
+      "lang2": "Malayalam",
+      "fam2": "Dravidian",
+      "z_core_swadesh": 4.5,
+      "z_cultural": 2.99,
+      "core_to_cult_ratio": 1.5
+    },
+    {
+      "lang1": "Hungarian",
+      "fam1": "Uralic",
+      "lang2": "Tatar",
+      "fam2": "Turkic",
+      "z_core_swadesh": 5.25,
+      "z_cultural": 5.91,
+      "core_to_cult_ratio": 0.89
+    },
+    {
+      "lang1": "Kildin Sami",
+      "fam1": "Uralic",
+      "lang2": "Armenian",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.18,
+      "z_cultural": 6.0,
+      "core_to_cult_ratio": 0.86
+    },
+    {
+      "lang1": "Hungarian",
+      "fam1": "Uralic",
+      "lang2": "Turkish",
+      "fam2": "Turkic",
+      "z_core_swadesh": 4.69,
+      "z_cultural": 5.66,
+      "core_to_cult_ratio": 0.83
+    },
+    {
+      "lang1": "Veps",
+      "fam1": "Uralic",
+      "lang2": "Bengali",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.09,
+      "z_cultural": 6.57,
+      "core_to_cult_ratio": 0.78
+    },
+    {
+      "lang1": "Hungarian",
+      "fam1": "Uralic",
+      "lang2": "North Azerbaijani",
+      "fam2": "Turkic",
+      "z_core_swadesh": 5.09,
+      "z_cultural": 7.03,
+      "core_to_cult_ratio": 0.72
+    },
+    {
+      "lang1": "Catalan",
+      "fam1": "Indo-European",
+      "lang2": "Standard Arabic",
+      "fam2": "Afro-Asiatic",
+      "z_core_swadesh": 5.12,
+      "z_cultural": 7.86,
+      "core_to_cult_ratio": 0.65
+    },
+    {
+      "lang1": "Erzya",
+      "fam1": "Uralic",
+      "lang2": "Western Farsi",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 4.8,
+      "z_cultural": 7.55,
+      "core_to_cult_ratio": 0.64
+    },
+    {
+      "lang1": "Khalkha Mongolian",
+      "fam1": "Mongolic-Khitan",
+      "lang2": "Nanai",
+      "fam2": "Tungusic",
+      "z_core_swadesh": 5.01,
+      "z_cultural": 7.97,
+      "core_to_cult_ratio": 0.63
+    },
+    {
+      "lang1": "Hungarian",
+      "fam1": "Uralic",
+      "lang2": "Northern Uzbek",
+      "fam2": "Turkic",
+      "z_core_swadesh": 4.7,
+      "z_cultural": 7.81,
+      "core_to_cult_ratio": 0.6
+    },
+    {
+      "lang1": "Meadow Mari",
+      "fam1": "Uralic",
+      "lang2": "Polish",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 6.22,
+      "z_cultural": 10.89,
+      "core_to_cult_ratio": 0.57
+    },
+    {
+      "lang1": "Kazakh",
+      "fam1": "Turkic",
+      "lang2": "Nanai",
+      "fam2": "Tungusic",
+      "z_core_swadesh": 4.96,
+      "z_cultural": 8.96,
+      "core_to_cult_ratio": 0.55
+    },
+    {
+      "lang1": "Hill Mari",
+      "fam1": "Uralic",
+      "lang2": "Polish",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 6.24,
+      "z_cultural": 11.51,
+      "core_to_cult_ratio": 0.54
+    },
+    {
+      "lang1": "Buryat",
+      "fam1": "Mongolic-Khitan",
+      "lang2": "Malayalam",
+      "fam2": "Dravidian",
+      "z_core_swadesh": 5.44,
+      "z_cultural": 10.32,
+      "core_to_cult_ratio": 0.53
+    },
+    {
+      "lang1": "Estonian",
+      "fam1": "Uralic",
+      "lang2": "Avar",
+      "fam2": "Nakh-Daghestanian",
+      "z_core_swadesh": 5.22,
+      "z_cultural": 9.8,
+      "core_to_cult_ratio": 0.53
+    },
+    {
+      "lang1": "Veps",
+      "fam1": "Uralic",
+      "lang2": "Western Farsi",
+      "fam2": "Indo-European",
+      "z_core_swadesh": 5.26,
+      "z_cultural": 10.18,
+      "core_to_cult_ratio": 0.52
+    },
+    {
+      "lang1": "Tundra Nenets",
+      "fam1": "Uralic",
+      "lang2": "Dargwa",
+      "fam2": "Nakh-Daghestanian",
+      "z_core_swadesh": 4.98,
+      "z_cultural": 10.07,
+      "core_to_cult_ratio": 0.49
+    },
+    {
+      "lang1": "Turkish",
+      "fam1": "Turkic",
+      "lang2": "Buryat",
+      "fam2": "Mongolic-Khitan",
+      "z_core_swadesh": 4.95,
+      "z_cultural": 10.07,
+      "core_to_cult_ratio": 0.49
+    },
+    {
+      "lang1": "Western Farsi",
+      "fam1": "Indo-European",
+      "lang2": "Adyghe",
+      "fam2": "Abkhaz-Adyge",
+      "z_core_swadesh": 4.79,
+      "z_cultural": 10.37,
+      "core_to_cult_ratio": 0.46
+    }
+  ]
+}

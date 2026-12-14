@@ -41,3 +41,6 @@ python3 run_lex_gpu.py
 
 ## License
 GNU General Public License v3.0 (GPL-3.0) — aligned with `lingpy/lingpy`.
+
+## Interactive World & Eurasian Contact Map
+Open [`global_language_contact_map.html`](global_language_contact_map.html) offline in any browser (zero external dependencies) to explore all **2,000 world languages** (266 families) and click any of the **107 Eurasian languages** to inspect GPU-discovered prehistoric core vs. loanword contact arcs.
