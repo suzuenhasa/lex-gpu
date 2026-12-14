@@ -1,0 +1,508 @@
+{
+  "northeuralex": {
+    "L_langs": 107,
+    "C_concepts": 1016,
+    "n_pairs": 5671,
+    "total_alignments_M": 63.38,
+    "gpu_sec": 0.1361,
+    "alignments_per_sec_M": 465.68,
+    "cpu_max_abs_err": 1.84e-08,
+    "cpu_python_est_sec": 2357.0,
+    "speedup_vs_cpu_python": 17318.0,
+    "family_auroc": 0.9226,
+    "top_cross_family_contacts": [
+      {
+        "lang1": "Western Farsi",
+        "id1": "pes",
+        "fam1": "Indo-European",
+        "lang2": "Northern Uzbek",
+        "id2": "uzn",
+        "fam2": "Turkic",
+        "z_score": 26.97,
+        "matched_sim": -0.018,
+        "null_sim": -0.1682,
+        "cognate_frac": 0.1024,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Komi-Permyak",
+        "id1": "koi",
+        "fam1": "Uralic",
+        "lang2": "Russian",
+        "id2": "rus",
+        "fam2": "Indo-European",
+        "z_score": 26.56,
+        "matched_sim": -0.0276,
+        "null_sim": -0.1769,
+        "cognate_frac": 0.1164,
+        "n_shared": 1005
+      },
+      {
+        "lang1": "Western Farsi",
+        "id1": "pes",
+        "fam1": "Indo-European",
+        "lang2": "North Azerbaijani",
+        "id2": "azj",
+        "fam2": "Turkic",
+        "z_score": 25.49,
+        "matched_sim": -0.0272,
+        "null_sim": -0.1737,
+        "cognate_frac": 0.1122,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "North Azerbaijani",
+        "id1": "azj",
+        "fam1": "Turkic",
+        "lang2": "Lezgian",
+        "id2": "lez",
+        "fam2": "Nakh-Daghestanian",
+        "z_score": 24.54,
+        "matched_sim": -0.0514,
+        "null_sim": -0.1988,
+        "cognate_frac": 0.1119,
+        "n_shared": 992
+      },
+      {
+        "lang1": "Bengali",
+        "id1": "ben",
+        "fam1": "Indo-European",
+        "lang2": "Malayalam",
+        "id2": "mal",
+        "fam2": "Dravidian",
+        "z_score": 23.26,
+        "matched_sim": -0.0314,
+        "null_sim": -0.1582,
+        "cognate_frac": 0.0621,
+        "n_shared": 1015
+      },
+      {
+        "lang1": "Komi-Permyak",
+        "id1": "koi",
+        "fam1": "Uralic",
+        "lang2": "Ukrainian",
+        "id2": "ukr",
+        "fam2": "Indo-European",
+        "z_score": 23.04,
+        "matched_sim": -0.0491,
+        "null_sim": -0.1787,
+        "cognate_frac": 0.0677,
+        "n_shared": 1005
+      },
+      {
+        "lang1": "Komi-Permyak",
+        "id1": "koi",
+        "fam1": "Uralic",
+        "lang2": "Croatian",
+        "id2": "hrv",
+        "fam2": "Indo-European",
+        "z_score": 21.3,
+        "matched_sim": -0.0536,
+        "null_sim": -0.1789,
+        "cognate_frac": 0.0508,
+        "n_shared": 1004
+      },
+      {
+        "lang1": "Komi-Permyak",
+        "id1": "koi",
+        "fam1": "Uralic",
+        "lang2": "Slovene",
+        "id2": "slv",
+        "fam2": "Indo-European",
+        "z_score": 20.67,
+        "matched_sim": -0.0468,
+        "null_sim": -0.1673,
+        "cognate_frac": 0.0568,
+        "n_shared": 1004
+      },
+      {
+        "lang1": "Russian",
+        "id1": "rus",
+        "fam1": "Indo-European",
+        "lang2": "Itelmen",
+        "id2": "itl",
+        "fam2": "Chukotko-Kamchatkan",
+        "z_score": 20.28,
+        "matched_sim": -0.0619,
+        "null_sim": -0.1966,
+        "cognate_frac": 0.1298,
+        "n_shared": 647
+      },
+      {
+        "lang1": "Western Farsi",
+        "id1": "pes",
+        "fam1": "Indo-European",
+        "lang2": "Lezgian",
+        "id2": "lez",
+        "fam2": "Nakh-Daghestanian",
+        "z_score": 20.21,
+        "matched_sim": -0.068,
+        "null_sim": -0.1916,
+        "cognate_frac": 0.0675,
+        "n_shared": 992
+      },
+      {
+        "lang1": "Western Farsi",
+        "id1": "pes",
+        "fam1": "Indo-European",
+        "lang2": "Standard Arabic",
+        "id2": "arb",
+        "fam2": "Afro-Asiatic",
+        "z_score": 20.03,
+        "matched_sim": -0.0175,
+        "null_sim": -0.1361,
+        "cognate_frac": 0.0856,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Erzya",
+        "id1": "myv",
+        "fam1": "Uralic",
+        "lang2": "Russian",
+        "id2": "rus",
+        "fam2": "Indo-European",
+        "z_score": 19.98,
+        "matched_sim": -0.0762,
+        "null_sim": -0.18,
+        "cognate_frac": 0.0738,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Komi-Permyak",
+        "id1": "koi",
+        "fam1": "Uralic",
+        "lang2": "Belarusian",
+        "id2": "bel",
+        "fam2": "Indo-European",
+        "z_score": 19.43,
+        "matched_sim": -0.0872,
+        "null_sim": -0.1972,
+        "cognate_frac": 0.0687,
+        "n_shared": 1005
+      },
+      {
+        "lang1": "Northern Pashto",
+        "id1": "pbu",
+        "fam1": "Indo-European",
+        "lang2": "Northern Uzbek",
+        "id2": "uzn",
+        "fam2": "Turkic",
+        "z_score": 19.31,
+        "matched_sim": -0.0655,
+        "null_sim": -0.174,
+        "cognate_frac": 0.0731,
+        "n_shared": 1013
+      },
+      {
+        "lang1": "Northern Uzbek",
+        "id1": "uzn",
+        "fam1": "Turkic",
+        "lang2": "Lezgian",
+        "id2": "lez",
+        "fam2": "Nakh-Daghestanian",
+        "z_score": 19.16,
+        "matched_sim": -0.0775,
+        "null_sim": -0.1937,
+        "cognate_frac": 0.0756,
+        "n_shared": 992
+      },
+      {
+        "lang1": "Hill Mari",
+        "id1": "mrj",
+        "fam1": "Uralic",
+        "lang2": "Chuvash",
+        "id2": "chv",
+        "fam2": "Turkic",
+        "z_score": 18.75,
+        "matched_sim": -0.0643,
+        "null_sim": -0.1851,
+        "cognate_frac": 0.087,
+        "n_shared": 1011
+      },
+      {
+        "lang1": "Northern Pashto",
+        "id1": "pbu",
+        "fam1": "Indo-European",
+        "lang2": "North Azerbaijani",
+        "id2": "azj",
+        "fam2": "Turkic",
+        "z_score": 18.75,
+        "matched_sim": -0.0816,
+        "null_sim": -0.1855,
+        "cognate_frac": 0.0809,
+        "n_shared": 1013
+      },
+      {
+        "lang1": "Erzya",
+        "id1": "myv",
+        "fam1": "Uralic",
+        "lang2": "Slovak",
+        "id2": "slk",
+        "fam2": "Indo-European",
+        "z_score": 18.5,
+        "matched_sim": -0.0731,
+        "null_sim": -0.1736,
+        "cognate_frac": 0.0512,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Bengali",
+        "id1": "ben",
+        "fam1": "Indo-European",
+        "lang2": "Kannada",
+        "id2": "kan",
+        "fam2": "Dravidian",
+        "z_score": 18.21,
+        "matched_sim": -0.0646,
+        "null_sim": -0.1668,
+        "cognate_frac": 0.0778,
+        "n_shared": 1015
+      },
+      {
+        "lang1": "Tatar",
+        "id1": "tat",
+        "fam1": "Turkic",
+        "lang2": "Lezgian",
+        "id2": "lez",
+        "fam2": "Nakh-Daghestanian",
+        "z_score": 17.87,
+        "matched_sim": -0.0884,
+        "null_sim": -0.2022,
+        "cognate_frac": 0.0736,
+        "n_shared": 992
+      }
+    ],
+    "finnish_cross_family": [
+      {
+        "lang1": "Finnish",
+        "id1": "fin",
+        "fam1": "Uralic",
+        "lang2": "Norwegian (Bokm\u00e5l)",
+        "id2": "nor",
+        "fam2": "Indo-European",
+        "z_score": 11.14,
+        "matched_sim": -0.0963,
+        "null_sim": -0.1646,
+        "cognate_frac": 0.0384,
+        "n_shared": 1015
+      },
+      {
+        "lang1": "Finnish",
+        "id1": "fin",
+        "fam1": "Uralic",
+        "lang2": "Swedish",
+        "id2": "swe",
+        "fam2": "Indo-European",
+        "z_score": 11.02,
+        "matched_sim": -0.0791,
+        "null_sim": -0.1497,
+        "cognate_frac": 0.0453,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Finnish",
+        "id1": "fin",
+        "fam1": "Uralic",
+        "lang2": "Danish",
+        "id2": "dan",
+        "fam2": "Indo-European",
+        "z_score": 10.5,
+        "matched_sim": -0.1124,
+        "null_sim": -0.173,
+        "cognate_frac": 0.0276,
+        "n_shared": 1015
+      },
+      {
+        "lang1": "Finnish",
+        "id1": "fin",
+        "fam1": "Uralic",
+        "lang2": "Icelandic",
+        "id2": "isl",
+        "fam2": "Indo-European",
+        "z_score": 10.28,
+        "matched_sim": -0.0859,
+        "null_sim": -0.1493,
+        "cognate_frac": 0.0226,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Finnish",
+        "id1": "fin",
+        "fam1": "Uralic",
+        "lang2": "Latvian",
+        "id2": "lav",
+        "fam2": "Indo-European",
+        "z_score": 9.9,
+        "matched_sim": -0.1138,
+        "null_sim": -0.1737,
+        "cognate_frac": 0.0276,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Finnish",
+        "id1": "fin",
+        "fam1": "Uralic",
+        "lang2": "Catalan",
+        "id2": "cat",
+        "fam2": "Indo-European",
+        "z_score": 8.78,
+        "matched_sim": -0.0808,
+        "null_sim": -0.1343,
+        "cognate_frac": 0.0187,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Finnish",
+        "id1": "fin",
+        "fam1": "Uralic",
+        "lang2": "Dutch",
+        "id2": "nld",
+        "fam2": "Indo-European",
+        "z_score": 8.13,
+        "matched_sim": -0.117,
+        "null_sim": -0.1643,
+        "cognate_frac": 0.0266,
+        "n_shared": 1016
+      },
+      {
+        "lang1": "Finnish",
+        "id1": "fin",
+        "fam1": "Uralic",
+        "lang2": "Russian",
+        "id2": "rus",
+        "fam2": "Indo-European",
+        "z_score": 8.12,
+        "matched_sim": -0.1116,
+        "null_sim": -0.1578,
+        "cognate_frac": 0.0217,
+        "n_shared": 1016
+      }
+    ],
+    "sound_laws": [
+      {
+        "pair": "eng-lat",
+        "label": "English (Germanic) vs Latin (Grimm's Law!)",
+        "top_non_identical_shifts": [
+          {
+            "c1": "F",
+            "c2": "W",
+            "lod": 1.75,
+            "n": 7
+          }
+        ]
+      },
+      {
+        "pair": "eng-deu",
+        "label": "English vs German (High German Consonant Shift!)",
+        "top_non_identical_shifts": [
+          {
+            "c1": "TH",
+            "c2": "D",
+            "lod": 3.71,
+            "n": 14
+          },
+          {
+            "c1": "D",
+            "c2": "T",
+            "lod": 1.64,
+            "n": 42
+          },
+          {
+            "c1": "W",
+            "c2": "F",
+            "lod": 1.64,
+            "n": 24
+          },
+          {
+            "c1": "T",
+            "c2": "TS",
+            "lod": 1.43,
+            "n": 16
+          },
+          {
+            "c1": "S",
+            "c2": "Z",
+            "lod": 1.11,
+            "n": 15
+          },
+          {
+            "c1": "TH",
+            "c2": "T",
+            "lod": 1.05,
+            "n": 10
+          },
+          {
+            "c1": "P",
+            "c2": "F",
+            "lod": 0.35,
+            "n": 10
+          },
+          {
+            "c1": "F",
+            "c2": "B",
+            "lod": 0.29,
+            "n": 8
+          }
+        ]
+      },
+      {
+        "pair": "fin-hun",
+        "label": "Finnish vs Hungarian (Deep Uralic Sound Laws!)",
+        "top_non_identical_shifts": []
+      },
+      {
+        "pair": "fin-swe",
+        "label": "Finnish (Uralic) vs Swedish (Germanic Loanwords!)",
+        "top_non_identical_shifts": [
+          {
+            "c1": "T",
+            "c2": "D",
+            "lod": 0.44,
+            "n": 14
+          },
+          {
+            "c1": "P",
+            "c2": "F",
+            "lod": -0.05,
+            "n": 5
+          }
+        ]
+      },
+      {
+        "pair": "gle-lat",
+        "label": "Irish (Celtic) vs Latin (Italo-Celtic!)",
+        "top_non_identical_shifts": []
+      },
+      {
+        "pair": "tur-khk",
+        "label": "Turkish (Turkic) vs Mongolian (Altaic Contact!)",
+        "top_non_identical_shifts": [
+          {
+            "c1": "M",
+            "c2": "T",
+            "lod": 0.44,
+            "n": 6
+          },
+          {
+            "c1": "K",
+            "c2": "X",
+            "lod": -0.76,
+            "n": 26
+          }
+        ]
+      }
+    ]
+  },
+  "asjp_global": {
+    "L_langs": 2000,
+    "n_families": 266,
+    "C_concepts": 100,
+    "n_pairs": 1999000,
+    "total_alignments_M": 999.5,
+    "gpu_sec": 0.5244,
+    "alignments_per_sec_M": 1905.99,
+    "blind_1nn_family_accuracy": 0.9275,
+    "mean_same_family_z": 2.71,
+    "mean_diff_family_z": 0.32
+  }
+}
