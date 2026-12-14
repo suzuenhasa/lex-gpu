@@ -3,3 +3,4 @@ lex-gpu
 data/
 __pycache__/
 *.pyc
+lex_gpu
